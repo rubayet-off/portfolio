@@ -264,11 +264,11 @@ export default function Home() {
               {[
                 {
                   label: "Programming Languages",
-                  skills: ["C", "C++", "Java", "JavaScript", "Python"],
+                  skills: ["C", "C++", "Java", "JavaScript", "TypeScript", "Python"],
                 },
                 {
                   label: "Web Development",
-                  skills: ["React.js", "Next.js"],
+                  skills: ["React.js", "Next.js", "HTML/CSS", "Tailwind CSS", "Node.js", "Express.js"],
                 },
                 {
                   label: "Databases",
@@ -447,7 +447,7 @@ export default function Home() {
                   <circle cx="12" cy="10" r="3" />
                 </svg>
               </div>
-              <p className="text-sm text-[#787878]">Based in</p>
+              <p className="text-sm text-[#787878]">Living in</p>
               <p className="mt-0.5 font-semibold text-[#EAEAEA]">
                 Dhaka, Bangladesh
               </p>
